@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this counterexample, please cite this repository."
+title: "A counterexample to the graph grabbing conjecture"
+type: software
+authors:
+  - family-names: Ireland
+    given-names: Dylan
+version: 1.0.0
+date-released: 2026-12-22
+repository-code: "https://github.com/dylanireland/graph-grabbing-counterexample"
+license: MIT
+abstract: >-
+  In 2012 D. E. Seacrest and T. Seacrest conjectured that the first player of the graph grabbing game
+  can always collect at least half of the total weight on a connected bipartite graph with an even number
+  of vertices. This repository has counterexamples with 14, 16 and 20 vertices, the last one with weights
+  0 and 1 only, two programs that check them from the rules of the game, and a proof that the one with 16
+  vertices is the first of infinitely many. Not peer reviewed. The programs are under the MIT License. The
+  text, the picture and the data are under the Creative Commons Attribution 4.0 International License
+  (CC BY 4.0).
+keywords:
+  - graph grabbing game
+  - combinatorial games
+  - graph theory
+  - counterexample
