@@ -1,0 +1,125 @@
+== search1 11 11 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 5, kept 2 with 3 weightings
+cores on 6 vertices: 17, kept 11 with 18 weightings
+cores on 7 vertices: 44, kept 22 with 54 weightings
+cores on 8 vertices: 182, kept 107 with 256 weightings
+cores on 9 vertices: 730, kept 383 with 1118 weightings
+cores on 10 vertices: 4032, kept 2239 with 5656 weightings
+COUNTEREXAMPLE: G has 20 vertices, H has 11. First minus second player: -1. Weight 1: 0 2 3 4 6 7 8 9 10. Leaf at: 0 2 3 4 6 7 8 9 10. Edges of H: 0-1 1-5 2-8 2-9 3-6 3-10 4-7 4-10 5-6 5-7 6-8 7-9 8-10 9-10
+cores on 11 vertices: 25598, kept 7308 with 30954 weightings
+K = 11, N = 11, M = 20: 38061 games, first player below half in 1
+== search1 8 12 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 5, kept 2 with 3 weightings
+cores on 6 vertices: 17, kept 11 with 18 weightings
+cores on 7 vertices: 44, kept 22 with 54 weightings
+cores on 8 vertices: 182, kept 107 with 256 weightings
+cores on 9 vertices: 584, kept 237 with 972 weightings
+cores on 10 vertices: 1955, kept 1283 with 5656 weightings
+cores on 11 vertices: 5559, kept 1719 with 19776 weightings
+cores on 12 vertices: 14879, kept 10838 with 128800 weightings
+K = 8, N = 12, M = 20: 155537 games, first player below half in 0
+== search1 7 13 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 5, kept 2 with 3 weightings
+cores on 6 vertices: 17, kept 11 with 18 weightings
+cores on 7 vertices: 44, kept 22 with 54 weightings
+cores on 8 vertices: 140, kept 65 with 256 weightings
+cores on 9 vertices: 381, kept 237 with 972 weightings
+cores on 10 vertices: 1011, kept 339 with 3768 weightings
+cores on 11 vertices: 2411, kept 1719 with 19776 weightings
+cores on 12 vertices: 5443, kept 1402 with 53312 weightings
+cores on 13 vertices: 11459, kept 8847 with 347136 weightings
+K = 7, N = 13, M = 20: 425297 games, first player below half in 0
+== search1 6 14 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 5, kept 2 with 3 weightings
+cores on 6 vertices: 17, kept 11 with 18 weightings
+cores on 7 vertices: 36, kept 14 with 46 weightings
+cores on 8 vertices: 96, kept 65 with 256 weightings
+cores on 9 vertices: 207, kept 63 with 624 weightings
+cores on 10 vertices: 461, kept 339 with 3768 weightings
+cores on 11 vertices: 911, kept 219 with 7776 weightings
+cores on 12 vertices: 1779, kept 1402 with 53312 weightings
+cores on 13 vertices: 3231, kept 619 with 83840 weightings
+cores on 14 vertices: 5735, kept 4752 with 670464 weightings
+K = 6, N = 14, M = 20: 820109 games, first player below half in 0
+== search1 5 15 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 5, kept 2 with 3 weightings
+cores on 6 vertices: 12, kept 6 with 18 weightings
+cores on 7 vertices: 23, kept 14 with 46 weightings
+cores on 8 vertices: 48, kept 17 with 160 weightings
+cores on 9 vertices: 88, kept 63 with 624 weightings
+cores on 10 vertices: 162, kept 40 with 1376 weightings
+cores on 11 vertices: 276, kept 219 with 7776 weightings
+cores on 12 vertices: 461, kept 84 with 11136 weightings
+cores on 13 vertices: 733, kept 619 with 83840 weightings
+cores on 14 vertices: 1141, kept 158 with 82432 weightings
+cores on 15 vertices: 1714, kept 1507 with 796160 weightings
+K = 5, N = 15, M = 20: 983573 games, first player below half in 0
+== search1 4 16 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 3, kept 2 with 2 weightings
+cores on 5 vertices: 4, kept 1 with 2 weightings
+cores on 6 vertices: 8, kept 6 with 18 weightings
+cores on 7 vertices: 12, kept 3 with 24 weightings
+cores on 8 vertices: 21, kept 17 with 160 weightings
+cores on 9 vertices: 30, kept 5 with 160 weightings
+cores on 10 vertices: 47, kept 40 with 1376 weightings
+cores on 11 vertices: 65, kept 8 with 1024 weightings
+cores on 12 vertices: 94, kept 84 with 11136 weightings
+cores on 13 vertices: 126, kept 12 with 6144 weightings
+cores on 14 vertices: 172, kept 158 with 82432 weightings
+cores on 15 vertices: 223, kept 16 with 32768 weightings
+cores on 16 vertices: 293, kept 274 with 567296 weightings
+K = 4, N = 16, M = 20: 702542 games, first player below half in 0
+== search1 3 17 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 2, kept 1 with 2 weightings
+cores on 5 vertices: 2, kept 1 with 2 weightings
+cores on 6 vertices: 3, kept 1 with 8 weightings
+cores on 7 vertices: 4, kept 3 with 24 weightings
+cores on 8 vertices: 5, kept 1 with 32 weightings
+cores on 9 vertices: 6, kept 5 with 160 weightings
+cores on 10 vertices: 8, kept 1 with 128 weightings
+cores on 11 vertices: 9, kept 8 with 1024 weightings
+cores on 12 vertices: 11, kept 1 with 512 weightings
+cores on 13 vertices: 13, kept 12 with 6144 weightings
+cores on 14 vertices: 15, kept 1 with 2048 weightings
+cores on 15 vertices: 17, kept 16 with 32768 weightings
+cores on 16 vertices: 20, kept 1 with 8192 weightings
+cores on 17 vertices: 22, kept 21 with 172032 weightings
+K = 3, N = 17, M = 20: 223076 games, first player below half in 0
+== search1 2 18 20
+cores on 2 vertices: 1, kept 1 with 0 weightings
+cores on 3 vertices: 1, kept 0 with 0 weightings
+cores on 4 vertices: 1, kept 1 with 2 weightings
+cores on 5 vertices: 1, kept 0 with 0 weightings
+cores on 6 vertices: 1, kept 1 with 8 weightings
+cores on 7 vertices: 1, kept 0 with 0 weightings
+cores on 8 vertices: 1, kept 1 with 32 weightings
+cores on 9 vertices: 1, kept 0 with 0 weightings
+cores on 10 vertices: 1, kept 1 with 128 weightings
+cores on 11 vertices: 1, kept 0 with 0 weightings
+cores on 12 vertices: 1, kept 1 with 512 weightings
+cores on 13 vertices: 1, kept 0 with 0 weightings
+cores on 14 vertices: 1, kept 1 with 2048 weightings
+cores on 15 vertices: 1, kept 0 with 0 weightings
+cores on 16 vertices: 1, kept 1 with 8192 weightings
+cores on 17 vertices: 1, kept 0 with 0 weightings
+cores on 18 vertices: 1, kept 1 with 32768 weightings
+K = 2, N = 18, M = 20: 43690 games, first player below half in 0

@@ -1,0 +1,133 @@
+== search2 11 11 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 5 (3 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2 5:1
+cores on 6 vertices: 17 (6 trees), kept 11 with 41 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5 5:4 6:5
+cores on 7 vertices: 44 (11 trees), kept 22 with 100 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8 5:11 6:13 7:8
+cores on 8 vertices: 182 (23 trees), kept 107 with 554 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16 5:27 6:48 7:44 8:42
+cores on 9 vertices: 730 (47 trees), kept 383 with 2090 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24 5:58 6:119 7:174 8:203 9:146
+cores on 10 vertices: 4032 (106 trees), kept 2239 with 12268 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39 5:115 6:299 7:550 8:944 9:1121 10:956
+cores on 11 vertices: 25598 (235 trees), kept 7308 with 61908 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56 5:211 6:635 7:1500 8:3148 9:5589 10:7807 11:6643
+games by number of vertices of G: 4:1 6:4 8:21 10:133 12:881 14:5672 16:19026 18:27922 20:23312
+K = 11, N = 11, M = 20: 76972 games, first player below half in 1
+COUNTEREXAMPLE: G has 20 vertices, H has 11. First minus second player: -1. Weight 1: 0 2 3 4 6 7 8 9 10. Leaf at: 0 2 3 4 6 7 8 9 10. Edges of H: 0-1 1-5 2-8 2-9 3-6 3-10 4-7 4-10 5-6 5-7 6-8 7-9 8-10 9-10
+== search2 8 12 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 5 (3 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2 5:1
+cores on 6 vertices: 17 (6 trees), kept 11 with 41 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5 5:4 6:5
+cores on 7 vertices: 44 (11 trees), kept 22 with 100 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8 5:11 6:13 7:8
+cores on 8 vertices: 182 (23 trees), kept 107 with 554 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16 5:27 6:48 7:44 8:42
+cores on 9 vertices: 584 (47 trees), kept 237 with 1944 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24 5:58 6:119 7:174 8:203
+cores on 10 vertices: 1955 (105 trees), kept 1283 with 11312 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39 5:115 6:299 7:550 8:944
+cores on 11 vertices: 5559 (230 trees), kept 1719 with 39552 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56 5:211 6:635 7:1500 8:3148
+cores on 12 vertices: 14879 (525 trees), kept 10838 with 257600 weightings; by vertices that are not cut vertices: 2:1 3:10 4:83 5:367 6:1318 7:3664 8:9436
+games by number of vertices of G: 4:1 6:4 8:21 10:133 12:881 14:6696 16:40274 18:112128 20:150976
+K = 8, N = 12, M = 20: 311114 games, first player below half in 0
+== search2 7 13 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 5 (3 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2 5:1
+cores on 6 vertices: 17 (6 trees), kept 11 with 41 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5 5:4 6:5
+cores on 7 vertices: 44 (11 trees), kept 22 with 100 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8 5:11 6:13 7:8
+cores on 8 vertices: 140 (23 trees), kept 65 with 512 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16 5:27 6:48 7:44
+cores on 9 vertices: 381 (46 trees), kept 237 with 1944 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24 5:58 6:119 7:174
+cores on 10 vertices: 1011 (101 trees), kept 339 with 7536 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39 5:115 6:299 7:550
+cores on 11 vertices: 2411 (214 trees), kept 1719 with 39552 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56 5:211 6:635 7:1500
+cores on 12 vertices: 5443 (465 trees), kept 1402 with 106624 weightings; by vertices that are not cut vertices: 2:1 3:10 4:83 5:367 6:1318 7:3664
+cores on 13 vertices: 11459 (985 trees), kept 8847 with 694272 weightings; by vertices that are not cut vertices: 2:1 3:12 4:113 5:607 6:2498 7:8228
+games by number of vertices of G: 4:1 6:4 8:21 10:133 12:881 14:6696 16:52520 18:263744 20:526592
+K = 7, N = 13, M = 20: 850592 games, first player below half in 0
+== search2 6 14 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 5 (3 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2 5:1
+cores on 6 vertices: 17 (6 trees), kept 11 with 41 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5 5:4 6:5
+cores on 7 vertices: 36 (11 trees), kept 14 with 92 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8 5:11 6:13
+cores on 8 vertices: 96 (22 trees), kept 65 with 512 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16 5:27 6:48
+cores on 9 vertices: 207 (43 trees), kept 63 with 1248 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24 5:58 6:119
+cores on 10 vertices: 461 (89 trees), kept 339 with 7536 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39 5:115 6:299
+cores on 11 vertices: 911 (175 trees), kept 219 with 15552 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56 5:211 6:635
+cores on 12 vertices: 1779 (346 trees), kept 1402 with 106624 weightings; by vertices that are not cut vertices: 2:1 3:10 4:83 5:367 6:1318
+cores on 13 vertices: 3231 (660 trees), kept 619 with 167680 weightings; by vertices that are not cut vertices: 2:1 3:12 4:113 5:607 6:2498
+cores on 14 vertices: 5735 (1229 trees), kept 4752 with 1340928 weightings; by vertices that are not cut vertices: 2:1 3:14 4:157 5:969 6:4594
+games by number of vertices of G: 4:1 6:4 8:21 10:133 12:881 14:6688 16:55920 18:400512 20:1176064
+K = 6, N = 14, M = 20: 1640224 games, first player below half in 0
+== search2 5 15 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 5 (3 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2 5:1
+cores on 6 vertices: 12 (6 trees), kept 6 with 36 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5 5:4
+cores on 7 vertices: 23 (10 trees), kept 14 with 92 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8 5:11
+cores on 8 vertices: 48 (19 trees), kept 17 with 320 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16 5:27
+cores on 9 vertices: 88 (34 trees), kept 63 with 1248 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24 5:58
+cores on 10 vertices: 162 (63 trees), kept 40 with 2752 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39 5:115
+cores on 11 vertices: 276 (109 trees), kept 219 with 15552 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56 5:211
+cores on 12 vertices: 461 (188 trees), kept 84 with 22272 weightings; by vertices that are not cut vertices: 2:1 3:10 4:83 5:367
+cores on 13 vertices: 733 (310 trees), kept 619 with 167680 weightings; by vertices that are not cut vertices: 2:1 3:12 4:113 5:607
+cores on 14 vertices: 1141 (502 trees), kept 158 with 164864 weightings; by vertices that are not cut vertices: 2:1 3:14 4:157 5:969
+cores on 15 vertices: 1714 (783 trees), kept 1507 with 1592320 weightings; by vertices that are not cut vertices: 2:1 3:16 4:206 5:1491
+games by number of vertices of G: 4:1 6:4 8:21 10:133 12:876 14:6496 16:51136 18:381696 20:1526784
+K = 5, N = 15, M = 20: 1967147 games, first player below half in 0
+== search2 4 16 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 3 (2 trees), kept 2 with 5 weightings; by vertices that are not cut vertices: 2:1 3:1 4:1
+cores on 5 vertices: 4 (3 trees), kept 1 with 4 weightings; by vertices that are not cut vertices: 2:1 3:1 4:2
+cores on 6 vertices: 8 (5 trees), kept 6 with 36 weightings; by vertices that are not cut vertices: 2:1 3:2 4:5
+cores on 7 vertices: 12 (8 trees), kept 3 with 48 weightings; by vertices that are not cut vertices: 2:1 3:3 4:8
+cores on 8 vertices: 21 (13 trees), kept 17 with 320 weightings; by vertices that are not cut vertices: 2:1 3:4 4:16
+cores on 9 vertices: 30 (20 trees), kept 5 with 320 weightings; by vertices that are not cut vertices: 2:1 3:5 4:24
+cores on 10 vertices: 47 (31 trees), kept 40 with 2752 weightings; by vertices that are not cut vertices: 2:1 3:7 4:39
+cores on 11 vertices: 65 (45 trees), kept 8 with 2048 weightings; by vertices that are not cut vertices: 2:1 3:8 4:56
+cores on 12 vertices: 94 (65 trees), kept 84 with 22272 weightings; by vertices that are not cut vertices: 2:1 3:10 4:83
+cores on 13 vertices: 126 (91 trees), kept 12 with 12288 weightings; by vertices that are not cut vertices: 2:1 3:12 4:113
+cores on 14 vertices: 172 (125 trees), kept 158 with 164864 weightings; by vertices that are not cut vertices: 2:1 3:14 4:157
+cores on 15 vertices: 223 (167 trees), kept 16 with 65536 weightings; by vertices that are not cut vertices: 2:1 3:16 4:206
+cores on 16 vertices: 293 (221 trees), kept 274 with 1134592 weightings; by vertices that are not cut vertices: 2:1 3:19 4:273
+games by number of vertices of G: 4:1 6:4 8:21 10:132 12:832 14:5568 16:37632 18:242688 20:1118208
+K = 4, N = 16, M = 20: 1405086 games, first player below half in 0
+== search2 3 17 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 2 (2 trees), kept 1 with 4 weightings; by vertices that are not cut vertices: 2:1 3:1
+cores on 5 vertices: 2 (2 trees), kept 1 with 4 weightings; by vertices that are not cut vertices: 2:1 3:1
+cores on 6 vertices: 3 (3 trees), kept 1 with 16 weightings; by vertices that are not cut vertices: 2:1 3:2
+cores on 7 vertices: 4 (4 trees), kept 3 with 48 weightings; by vertices that are not cut vertices: 2:1 3:3
+cores on 8 vertices: 5 (5 trees), kept 1 with 64 weightings; by vertices that are not cut vertices: 2:1 3:4
+cores on 9 vertices: 6 (6 trees), kept 5 with 320 weightings; by vertices that are not cut vertices: 2:1 3:5
+cores on 10 vertices: 8 (8 trees), kept 1 with 256 weightings; by vertices that are not cut vertices: 2:1 3:7
+cores on 11 vertices: 9 (9 trees), kept 8 with 2048 weightings; by vertices that are not cut vertices: 2:1 3:8
+cores on 12 vertices: 11 (11 trees), kept 1 with 1024 weightings; by vertices that are not cut vertices: 2:1 3:10
+cores on 13 vertices: 13 (13 trees), kept 12 with 12288 weightings; by vertices that are not cut vertices: 2:1 3:12
+cores on 14 vertices: 15 (15 trees), kept 1 with 4096 weightings; by vertices that are not cut vertices: 2:1 3:14
+cores on 15 vertices: 17 (17 trees), kept 16 with 65536 weightings; by vertices that are not cut vertices: 2:1 3:16
+cores on 16 vertices: 20 (20 trees), kept 1 with 16384 weightings; by vertices that are not cut vertices: 2:1 3:19
+cores on 17 vertices: 22 (22 trees), kept 21 with 344064 weightings; by vertices that are not cut vertices: 2:1 3:21
+games by number of vertices of G: 4:1 6:4 8:20 10:112 12:576 14:3072 16:16384 18:81920 20:344064
+K = 3, N = 17, M = 20: 446153 games, first player below half in 0
+== search2 2 18 20
+cores on 2 vertices: 1 (1 trees), kept 1 with 1 weightings; by vertices that are not cut vertices: 2:1
+cores on 3 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 4 vertices: 1 (1 trees), kept 1 with 4 weightings; by vertices that are not cut vertices: 2:1
+cores on 5 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 6 vertices: 1 (1 trees), kept 1 with 16 weightings; by vertices that are not cut vertices: 2:1
+cores on 7 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 8 vertices: 1 (1 trees), kept 1 with 64 weightings; by vertices that are not cut vertices: 2:1
+cores on 9 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 10 vertices: 1 (1 trees), kept 1 with 256 weightings; by vertices that are not cut vertices: 2:1
+cores on 11 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 12 vertices: 1 (1 trees), kept 1 with 1024 weightings; by vertices that are not cut vertices: 2:1
+cores on 13 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 14 vertices: 1 (1 trees), kept 1 with 4096 weightings; by vertices that are not cut vertices: 2:1
+cores on 15 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 16 vertices: 1 (1 trees), kept 1 with 16384 weightings; by vertices that are not cut vertices: 2:1
+cores on 17 vertices: 1 (1 trees), kept 0 with 0 weightings; by vertices that are not cut vertices: 2:1
+cores on 18 vertices: 1 (1 trees), kept 1 with 65536 weightings; by vertices that are not cut vertices: 2:1
+games by number of vertices of G: 4:1 6:4 8:16 10:64 12:256 14:1024 16:4096 18:16384 20:65536
+K = 2, N = 18, M = 20: 87381 games, first player below half in 0

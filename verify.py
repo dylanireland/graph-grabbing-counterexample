@@ -3,7 +3,8 @@
 
     python3 verify.py                checks every board in boards.json
     python3 verify.py --positive     also checks the same boards with 1 added to every weight
-    python3 verify.py --family 6     also checks the boards built from K(m,m) for m = 4 to 6
+    python3 verify.py --family 6     also checks the boards built from K(m,m) for m = 4 to 6, and shows
+                                     that m = 3 is too small
     python3 verify.py --play cube    lets you play the first player against best play
 
 The game: a connected graph has a weight of at least 0 on every vertex. Two players take turns. A move
@@ -105,15 +106,20 @@ def positive(board):
             "first": board["first"] + half, "second": board["second"] + half}
 
 
-def check(title, board):
+def check(title, board, counterexample=True):
     names, near, weight = prepare(board)
     best, moves, known = solver(near, weight)
     full = (1 << len(names)) - 1
     first, total = best(full), sum(weight)
     print("%s: %d vertices, %d edges, total weight %d" % (title, len(names), len(board["edges"]), total))
     print("  first player %d, second player %d (%d sets of vertices examined)" % (first, total - first, len(known) - 1))
-    good = first == board["first"] and total - first == board["second"] and 2 * first < total
-    print("  the first player cannot get half" if good else "  THIS IS NOT WHAT THE FILE SAYS")
+    good = first == board["first"] and total - first == board["second"] and (2 * first < total) == counterexample
+    if not good:
+        print("  THIS IS NOT THE EXPECTED RESULT")
+    elif counterexample:
+        print("  the first player cannot get half")
+    else:
+        print("  the first player gets more than half, as expected: this is not a counterexample")
     return good
 
 
@@ -157,9 +163,11 @@ def main():
     if args.positive:
         good += [check(title + ", 1 added to every weight", positive(board)) for title, board in boards.items()]
     good += [check("family, m = %d" % m, family(m)) for m in range(4, args.family + 1)]
+    if args.family:
+        good.append(check("family, m = 3", dict(family(3), first=7, second=6), counterexample=False))
     if not all(good):
         sys.exit("NOT CONFIRMED")
-    print("CONFIRMED: every board above is a counterexample.")
+    print("CONFIRMED: every board above is a counterexample%s." % (", except the family for m = 3" if args.family else ""))
 
 
 if __name__ == "__main__":
