@@ -2,6 +2,8 @@
 
 By Dylan Ireland, December 2026. Not peer reviewed. Corrections are welcome: please open an issue.
 
+The paper is on Hexagon: [hexagon:2612.06918](https://hexagonmath.org/2612.06918).
+
 In 2012 D. E. Seacrest and T. Seacrest conjectured that the first player of the graph grabbing game can
 always collect at least half of the total weight on a connected bipartite graph with an even number of
 vertices. That is false. On the cube with one extra vertex at each corner, weighted as in the picture,
