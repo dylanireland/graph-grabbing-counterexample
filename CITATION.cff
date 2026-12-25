@@ -12,8 +12,9 @@ license: MIT
 abstract: >-
   In 2012 D. E. Seacrest and T. Seacrest conjectured that the first player of the graph grabbing game
   can always collect at least half of the total weight on a connected bipartite graph with an even number
-  of vertices. This repository has counterexamples with 14, 16 and 20 vertices, the last one with weights
-  0 and 1 only, two programs that check them from the rules of the game, a proof that the one with 16
+  of vertices. The first counterexample was published by the GitHub user iimizu in November 2026. It has 20
+  vertices and weights 0 and 1. This repository has it as well, found independently, and others with 14 and 16
+  vertices, two programs that check them from the rules of the game, a proof that the one with 16
   vertices is the first of infinitely many, and a proof with a computer search that no counterexample with
   weights 0 and 1 has fewer than 20 vertices. Not peer reviewed. The programs are under the MIT License. The
   text, the picture and the data are under the Creative Commons Attribution 4.0 International License

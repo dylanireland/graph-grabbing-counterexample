@@ -10,6 +10,13 @@ vertices. That is false. On the cube with one extra vertex at each corner, weigh
 the first player collects 8 of 17 and the second player collects 9. The cube is the first of infinitely
 many counterexamples ([proof](proof.md)).
 
+**This was not the first counterexample.** The GitHub user iimizu published one on 27 November 2026, in
+[ai-math-results](https://github.com/iimizu/ai-math-results/tree/main/results/2026-11-27-grabbing-gold), with a
+proof that the program Lean has checked. It has 20 vertices and weights 0 and 1, and the first player gets 4 of 9.
+It is the same board as the one called zero-one here, which was found independently. The author of this page learned of it on
+24 December 2026. New here are the boards with 16 and 14 vertices, the infinite family with a proof by hand,
+the proof that 20 vertices are the fewest possible for weights 0 and 1, and what follows for two later conjectures.
+
 <p align="center">
   <img src="cube.svg" width="440" alt="The cube with a leaf on every corner. The numbers in the circles are the weights, and the three digits next to a corner are its name.">
 </p>
@@ -140,7 +147,7 @@ excludes.
 The master's thesis of G. Badiambile (Université de Montréal, October 2026, page 50) still lists the
 conjecture as open [10]. So does [MathWorld](https://mathworld.wolfram.com/GraphGrabbingGame.html), in a
 page of 21 December 2026. A search of arXiv, DataCite, OpenAlex, GitHub, MathWorld and the Palomar
-registry on 22 December 2026 found no earlier counterexample.
+registry on 22 December 2026 missed the counterexample of 27 November 2026 that is named at the top of this page.
 
 1. D. E. Seacrest and T. Seacrest, [Grabbing the gold](https://doi.org/10.1016/j.disc.2012.01.010),
    *Discrete Mathematics* 312 (2012), 1804-1806. Free to read.
